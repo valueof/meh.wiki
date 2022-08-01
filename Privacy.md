@@ -5,10 +5,10 @@ To use this service you have to upload a copy of your Medium archive. This archi
 
 This service doesn't have any client-side trackers.
 
-## Logs
+### Logs
 To maintain this service and diagnose any problems with it, we store some server-side logs. Logs are deleted after seven days.
 
-### Access logs
+#### Access logs
 These are typical web server access logs, stored in the following format:
 ```
 127.0.0.1 - - [01/Aug/2022:04:34:11 +0000] "GET / HTTP/1.1" 200 396 "-" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/103.0.5060.134 Safari/537.36"
@@ -19,7 +19,7 @@ They include the following information about you:
 3. HTTP information (method, path, version)
 4. Your browser's user agent identifier
 
-### Application logs
+#### Application logs
 These logs allow us to diagnose any issues, if any. They're stored in the following format:
 ```
 Aug  1 05:11:35 <server name> meh[8173]: [<randomly generated request id>]2022/08/01 05:11:35 <message>
