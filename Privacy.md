@@ -31,3 +31,6 @@ We use information only to provide and maintain this service.
 
 ## Disclosure of Information
 We don't share your information. However, we may disclose whatever logs we have if we receive a lawful request by law enforcement.
+
+## Questions
+If you have any questions [create an issue](https://github.com/valueof/meh/issues) or [send an email](mailto:anton@kovalyov.net).
