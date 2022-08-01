@@ -22,7 +22,7 @@ They include the following information about you:
 ### Application logs
 These logs allow us to diagnose any issues, if any. They're stored in the following format:
 ```
-Aug  1 05:11:35 <server name> meh[8173]: [<randomly generated request id>]2022/08/01 05:11:35 Uploaded /var/tmp/mehserver/<hashsum>/upload.zip
+Aug  1 05:11:35 <server name> meh[8173]: [<randomly generated request id>]2022/08/01 05:11:35 <message>
 ```
 These logs might include the name of the file you uploaded and filenames of its contents. You can inspect all our application logs by reading [the source code for this service](https://github.com/valueof/meh).
 
