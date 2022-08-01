@@ -25,3 +25,9 @@ These logs allow us to diagnose any issues, if any. They're stored in the follow
 Aug  1 05:11:35 <server name> meh[8173]: [<randomly generated request id>]2022/08/01 05:11:35 Uploaded /var/tmp/mehserver/<hashsum>/upload.zip
 ```
 These logs might include the name of the file you uploaded and filenames of its contents. You can inspect all our application logs by reading [the source code for this service](https://github.com/valueof/meh).
+
+## Uses of Information
+We use information you provide only to provide and maintain this service.
+
+## Disclosure of Information
+We don't share your information. However, we may disclose whatever logs we have if we receive a lawful request by law enforcement.
